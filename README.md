@@ -10,11 +10,11 @@
 
 ### 🚀 About Me
 
-🔭 &nbsp;I'm currently working on **Currently working on hands-on cybersecurity labs using TryHackMe, Hack The Box, Nmap, Nessus, Wireshark, and Splunk**  
-🌱 &nbsp;I'm currently learning **Currently working on Information Security GRC, ISO 27001 implementation, NIST RMF, and risk assessment projects.**  
-👯 &nbsp;I'm looking to collaborate on **Looking to collaborate on open-source cybersecurity, Governance, Risk &amp; Compliance (GRC), IT risk management, and security automation projects**  
-🤔 &nbsp;I'm looking for help with **Looking for help with enterprise GRC projects, ISO 27001 implementation, ServiceNow GRC, Microsoft Purview, and cloud security governance.**  
-💬 &nbsp;Ask me about **Ask me about cybersecurity governance, risk assessments, compliance frameworks, security controls, and banking-sector compliance.**  
+🔭 &nbsp;I'm currently working on **hands-on cybersecurity labs using TryHackMe, Hack The Box, Nmap, Nessus, Wireshark, and Splunk**  
+🌱 &nbsp;I'm currently learning **Information Security GRC, ISO 27001 implementation, NIST RMF, and risk assessment projects.**  
+👯 &nbsp;I'm looking to collaborate on **open-source cybersecurity, Governance, Risk &amp; Compliance (GRC), IT risk management, and security automation projects**  
+🤔 &nbsp;I'm looking for help with **enterprise GRC projects, ISO 27001 implementation, ServiceNow GRC, Microsoft Purview, and cloud security governance.**  
+💬 &nbsp;Ask me about **cybersecurity governance, risk assessments, compliance frameworks, security controls, and banking-sector compliance.**  
 😄 &nbsp;Pronouns: **He/Him**  
 ⚡ &nbsp;Fun fact: **I transitioned from banking to cybersecurity, bringing real-world compliance and risk management experience into Information Security.**
 
@@ -22,8 +22,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
